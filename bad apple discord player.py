@@ -96,4 +96,4 @@ async def on_message(message):
 
                     disp = True
 
-client.run('')#<--- Put bot token here
+client.run('7cda8897eff4d8cfb883270db0cacd242b4ac1742a49e6cd4dc66ca360a05140')#<--- Put bot token here
